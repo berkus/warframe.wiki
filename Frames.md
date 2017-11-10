@@ -3,53 +3,82 @@
 ### Chroma
 
 * [x] Blueprint
+* [ ] Systems
+* [ ] Chassis
+* [ ] Neuroptics
 
 ### Harrow
 
+* [ ] Systems
 * [x] Chassis
+* [ ] Neuroptics
 
 ### Hydroid
 
+* [ ] Systems
 * [x] Chassis
+* [ ] Neuroptics
 
 ### Ivara
 
 * [x] Systems
+* [ ] Chassis (5.64% drop from Ceres/Bode, Jupiter/Amalthea)
+* [ ] Neuroptics (7.52% drop from Uranus/Rosalind, Neptune/Laomedeia)
+* [ ] Blueprint (7.52% drop from Uranus/Rosalind, Neptune/Laomedeia)
 
 ### Nekros Prime
 
+* [ ] Systems
 * [x] Chassis
+* [ ] Neuroptics
+* [ ] Blueprint
 
 ### Nova
 
+* [ ] Systems
 * [x] Chassis
 * [x] Neuroptics
+* [ ] Blueprint
 
 ### Nyx
 
-* [x] Neuroptics
 * [x] Systems
+* [ ] Chassis
+* [x] Neuroptics
+* [ ] Blueprint
 
 ### Saryn Prime
 
 * [x] Systems
+* [ ] Chassis
+* [ ] Neuroptics
+* [ ] Blueprint
 
 ### Titania
 
+* [ ] Systems
+* [ ] Chassis
+* [ ] Neuroptics
 * [x] Blueprint
 
 ### Valkyr
 
 * [x] Systems
+* [ ] Chassis
+* [ ] Neuroptics
 
 ### Valkyr Prime
 
+* [ ] Systems
+* [ ] Chassis
+* [ ] Neuroptics
 * [x] Blueprint
 
 ### Vauban
 
-* [x] Chassis
 * [x] Systems
+* [x] Chassis
+* [ ] Neuroptics
 
 ## Not started
 
