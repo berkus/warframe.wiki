@@ -3,9 +3,9 @@
 ### Chroma
 
 * [x] Blueprint
-* [ ] Systems
-* [ ] Chassis
-* [ ] Neuroptics
+* [ ] Systems (quest drop)
+* [ ] Chassis (quest drop)
+* [ ] Neuroptics (quest drop)
 
 ### Harrow
 
