@@ -72,13 +72,6 @@
 * [ ] Neuroptics
 * [x] Blueprint
 
-### Vauban
-
-* [x] Systems
-* [x] Chassis
-* [x] Neuroptics
-* [ ] Blueprint
-
 ## Not started
 
 ### Ash
@@ -118,5 +111,6 @@ Source: dojo research
 ### Oberon
 ### Rhino
 ### Trinity
+### Vauban
 ### Volt
 
