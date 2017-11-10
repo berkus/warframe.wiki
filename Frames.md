@@ -5,7 +5,7 @@
 * [x] Blueprint
 * [ ] Systems (quest drop)
 * [ ] Chassis (quest drop)
-* [ ] Neuroptics (quest drop)
+* [ ] Neuroptics (quest drop - Uranus junction)
 
 ### Harrow
 
@@ -35,17 +35,15 @@
 
 ### Nova
 
-* [ ] Systems
+* [ ] Systems (Europe/Naamah, boss drop - RAPTOR)
 * [x] Chassis
 * [x] Neuroptics
-* [ ] Blueprint
 
 ### Nyx
 
 * [x] Systems
 * [ ] Chassis
 * [x] Neuroptics
-* [ ] Blueprint
 
 ### Saryn Prime
 
