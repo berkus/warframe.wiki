@@ -76,7 +76,8 @@
 
 * [x] Systems
 * [x] Chassis
-* [ ] Neuroptics
+* [x] Neuroptics
+* [ ] Blueprint
 
 ## Not started
 
