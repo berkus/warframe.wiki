@@ -70,10 +70,6 @@
 
 ### Ash
 ### Atlas
-### Banshee
-
-Source: dojo research
-
 ### Ember
 ### Equinox
 ### Hydroid Prime
@@ -98,6 +94,7 @@ Source: dojo research
 
 ## Complete
 
+### Banshee
 ### Excalibur
 ### Frost
 ### Frost Prime
