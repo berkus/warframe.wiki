@@ -62,3 +62,25 @@
 #### Sniper
 
 * [Sniper, x2] Charged Chamber (+10% Bonus Damage on first shot)
+
+### Secondary
+
+#### Pistol
+
+* [Pistol, x4] Concussion Rounds (+10% Impact)
+* [Pistol, x17] Convulsion (+15% Electricity)
+* [Pistol, x3] Deep Freeze (+15% Cold)
+* [Pistol, x3] Expel Infested (+5% Damage to Infested)
+* [Pistol, x2] Gunslinger (+12% Fire Rate)
+* [Pistol, x3] Hawk Eye (+20% Zoom)
+* [Pistol, x19] Heated Charge (+15% Heat)
+* [Pistol, x2] Hornet Strike (+20% Damage)
+* [Pistol, x14] No Return (+10% Puncture)
+* [Pistol, x13] Perpetual Agony (+5% Status Duration)
+* [Pistol, x36] Pistol Gambit (+20% Critical chance)
+* [Pistol, x13] Quickdraw (+8% Reload speed)
+* [Pistol, x5] Razor Shot (+10% Slash)
+* [Pistol, x6] Slip Magazine (+5% Mag capacity)
+* [Pistol, x6] Suppress (-25% Hear Gunfire)
+* [Pistol] Sure Shot (+2.5% Status chance)
+* [Pistol, x23] Trick Mag (+15% Ammo max)
