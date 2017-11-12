@@ -33,16 +33,10 @@
 * [ ] Neuroptics
 * [ ] Blueprint
 
-### Nova
-
-* [x] Systems (Europe/Naamah, boss drop - RAPTOR)
-* [x] Chassis
-* [x] Neuroptics
-
 ### Nyx
 
 * [x] Systems
-* [ ] Chassis
+* [ ] Chassis (Infested Invasions, boss drop - PHORID)
 * [x] Neuroptics
 
 ### Saryn Prime
@@ -108,6 +102,7 @@ Source: dojo research
 ### Frost
 ### Frost Prime
 ### Mag
+### Nova
 ### Oberon
 ### Rhino
 ### Trinity
