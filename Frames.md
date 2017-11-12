@@ -35,7 +35,7 @@
 
 ### Nova
 
-* [ ] Systems (Europe/Naamah, boss drop - RAPTOR)
+* [x] Systems (Europe/Naamah, boss drop - RAPTOR)
 * [x] Chassis
 * [x] Neuroptics
 
