@@ -5,7 +5,13 @@
 * [x] Blueprint
 * [ ] Systems (quest drop)
 * [ ] Chassis (quest drop)
-* [ ] Neuroptics (quest drop - Uranus junction)
+* [x] Neuroptics (quest drop - Uranus junction)
+
+### Ember
+
+* [ ] Systems (boss drop - Saturn/Tethys)
+* [ ] Chassis (boss drop - Saturn/Tethys)
+* [x] Neuroptics
 
 ### Harrow
 
@@ -70,7 +76,6 @@
 
 ### Ash
 ### Atlas
-### Ember
 ### Equinox
 ### Hydroid Prime
 ### Inaros
