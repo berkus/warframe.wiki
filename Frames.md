@@ -101,7 +101,7 @@ Source: dojo research
 
 ### Banshee
 ### Excalibur
-### Frost
+### Frost [reached rank 30 and deleted]
 ### Frost Prime
 ### Mag
 ### Nova
