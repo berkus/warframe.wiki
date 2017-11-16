@@ -2,10 +2,10 @@
 
 ### Chroma
 
-* [x] Blueprint
-* [ ] Systems (quest drop)
-* [ ] Chassis (quest drop)
-* [x] Neuroptics (quest drop - Uranus junction)
+* [x] Blueprint — need 1 Volt Neuroptics to build (from dojo)
+* [ ] Systems (quest drop) — need 1 Saryn Systems to build
+* [ ] Chassis (quest drop) — need 1 Frost Chassis to build
+* [x] Neuroptics (quest drop - Uranus junction) — need 1 Ember Neuroptics to build
 
 ### Ember
 
