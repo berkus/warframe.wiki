@@ -32,12 +32,6 @@
 * [ ] Neuroptics (7.52% drop from Uranus/Rosalind, Neptune/Laomedeia)
 * [ ] Blueprint (7.52% drop from Uranus/Rosalind, Neptune/Laomedeia)
 
-### Nekros
-
-* [x] Systems
-* [x] Chassis
-* [ ] Neuroptics (boss drop - Orokin Derelict/Lephantis)
-
 ### Nekros Prime
 
 * [ ] Systems
@@ -109,6 +103,7 @@ Source: dojo research
 ### Frost [reached rank 30 and deleted]
 ### Frost Prime
 ### Mag
+### Nekros
 ### Nova
 ### Oberon
 ### Rhino
