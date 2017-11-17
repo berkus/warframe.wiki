@@ -11,7 +11,7 @@
 
 * [ ] Systems (boss drop - Saturn/Tethys)
 * [x] Chassis
-* [ ] Neuroptics
+* [x] Neuroptics
 
 ### Harrow
 
