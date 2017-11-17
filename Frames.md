@@ -39,6 +39,14 @@
 * [ ] Neuroptics
 * [ ] Blueprint
 
+### Nezha
+
+Bought blueprints from dojo, need resources to build
+
+* [ ] Systems
+* [ ] Chassis
+* [ ] Neuroptics
+
 ### Nyx
 
 * [x] Systems
@@ -83,10 +91,6 @@
 ### Loki
 ### Mesa
 ### Mirage
-### Nezha
-
-Source: dojo research
-
 ### Nidus
 ### Octavia
 ### Saryn
