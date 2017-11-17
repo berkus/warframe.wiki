@@ -9,7 +9,7 @@
 
 ### Ember
 
-* [ ] Systems (boss drop - Saturn/Tethys)
+* [x] Systems (boss drop - Saturn/Tethys)
 * [x] Chassis
 * [x] Neuroptics
 
