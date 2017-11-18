@@ -13,6 +13,10 @@
 * [ ] Chassis (quest drop) — need 1 Frost Chassis to build
 * [x] Neuroptics (quest drop - Uranus junction) — need 1 Ember Neuroptics to build - building
 
+### Equinox
+
+* [x] Night Systems (boss drop - Titania/Uranus, Tyl Regor)
+
 ### Harrow
 
 * [ ] Systems
@@ -83,7 +87,6 @@ Bought blueprints from dojo, need resources to build
 ## Not started
 
 ### Atlas
-### Equinox
 ### Hydroid Prime
 ### Inaros
 ### Limbo
