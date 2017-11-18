@@ -1,5 +1,11 @@
 ## In progress
 
+### Ash
+
+* [x] Systems (quest drop - Natah)
+* [ ] Chassis
+* [ ] Neuroptics
+
 ### Chroma
 
 * [x] Blueprint — need 1 Volt Neuroptics to build (from dojo — building)
@@ -82,7 +88,6 @@ Bought blueprints from dojo, need resources to build
 
 ## Not started
 
-### Ash
 ### Atlas
 ### Equinox
 ### Hydroid Prime
