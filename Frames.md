@@ -10,7 +10,7 @@
 
 * [x] Blueprint — need 1 Volt Neuroptics to build (from dojo — building)
 * [ ] Systems (quest drop) — need 1 Saryn Systems to build
-* [ ] Chassis (quest drop) — need 1 Frost Chassis to build
+* [x] Chassis (quest drop) — need 1 Frost Chassis to build
 * [x] Neuroptics (quest drop - Uranus junction) — need 1 Ember Neuroptics to build - building
 
 ### Equinox
