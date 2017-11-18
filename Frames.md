@@ -36,6 +36,15 @@
 * [ ] Neuroptics (7.52% drop from Uranus/Rosalind, Neptune/Laomedeia)
 * [ ] Blueprint (7.52% drop from Uranus/Rosalind, Neptune/Laomedeia)
 
+### Limbo
+
+quest item
+
+* [ ] Systems
+* [ ] Chassis
+* [ ] Neuroptics
+* [ ] Blueprint
+
 ### Nekros Prime
 
 * [ ] Systems
@@ -89,7 +98,6 @@ Bought blueprints from dojo, need resources to build
 ### Atlas
 ### Hydroid Prime
 ### Inaros
-### Limbo
 ### Loki
 ### Mesa
 ### Mirage
