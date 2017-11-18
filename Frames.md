@@ -13,12 +13,6 @@
 * [ ] Chassis (quest drop) — need 1 Frost Chassis to build
 * [x] Neuroptics (quest drop - Uranus junction) — need 1 Ember Neuroptics to build - building
 
-### Ember
-
-* [x] Systems (boss drop - Saturn/Tethys)
-* [x] Chassis
-* [x] Neuroptics
-
 ### Harrow
 
 * [ ] Systems
@@ -108,6 +102,7 @@ Source: dojo research
 ## Complete
 
 ### Banshee
+### Ember
 ### Excalibur
 ### Frost [reached rank 30 and deleted]
 ### Frost Prime
