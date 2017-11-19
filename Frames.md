@@ -66,12 +66,6 @@ Bought blueprints from dojo, need resources to build
 * [ ] Chassis
 * [ ] Neuroptics
 
-### Nyx
-
-* [x] Systems
-* [x] Chassis
-* [x] Neuroptics
-
 ### Saryn Prime
 
 * [x] Systems
@@ -125,6 +119,7 @@ Source: dojo research
 ### Mag
 ### Nekros
 ### Nova
+### Nyx
 ### Oberon
 ### Rhino
 ### Trinity
