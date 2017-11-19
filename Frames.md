@@ -69,7 +69,7 @@ Bought blueprints from dojo, need resources to build
 ### Nyx
 
 * [x] Systems
-* [ ] Chassis (Infested Invasions, boss drop - PHORID)
+* [x] Chassis
 * [x] Neuroptics
 
 ### Saryn Prime
