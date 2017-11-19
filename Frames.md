@@ -1,3 +1,6 @@
+Total slot capacity needed for frames: 37
+
+
 ## In progress
 
 ### Ash
