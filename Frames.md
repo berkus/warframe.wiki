@@ -45,6 +45,12 @@ quest item
 * [x] Neuroptics
 * [ ] Blueprint
 
+### Loki
+
+* [ ] Systems (boos drop - Neptune/Psamathe, Hyena pack)
+* [x] Chassis
+* [ ] Neuroptics (boos drop - Neptune/Psamathe, Hyena pack)
+
 ### Nekros Prime
 
 * [ ] Systems
@@ -98,7 +104,6 @@ Bought blueprints from dojo, need resources to build
 ### Atlas
 ### Hydroid Prime
 ### Inaros
-### Loki
 ### Mesa
 ### Mirage
 ### Nidus
