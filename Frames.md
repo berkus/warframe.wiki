@@ -35,7 +35,7 @@ Total slot capacity needed for frames: 37
 ### Ivara
 
 * [x] Systems
-* [ ] Chassis (5.64% drop from Ceres/Bode, Jupiter/Amalthea)
+* [ ] Chassis (5.64% drop from Ceres/Bode, Jupiter/Amalthea, 7.52% drop from Pavlov/Lua)
 * [ ] Neuroptics (7.52% drop from Uranus/Rosalind, Neptune/Laomedeia)
 * [ ] Blueprint (7.52% drop from Uranus/Rosalind, Neptune/Laomedeia)
 
