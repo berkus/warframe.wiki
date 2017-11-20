@@ -11,10 +11,10 @@ Total slot capacity needed for frames: 37
 
 ### Chroma
 
-* [x] Blueprint — need 1 Volt Neuroptics to build (from dojo — building)
+* [x] Blueprint
 * [x] Systems (quest drop) — need 1 Saryn Systems (— boss drop,  Kela De Thaym on Merrow, Sedna) to build (quest drop - Pluto junction)
-* [x] Chassis (quest drop) — need 1 Frost Chassis to build
-* [x] Neuroptics (quest drop - Uranus junction) — need 1 Ember Neuroptics to build - building
+* [x] Chassis (quest drop)
+* [x] Neuroptics (quest drop - Uranus junction)
 
 ### Equinox
 
