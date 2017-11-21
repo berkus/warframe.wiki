@@ -56,7 +56,7 @@ quest item
 
 ### Nekros Prime
 
-* [ ] Systems
+* [x] Systems
 * [x] Chassis
 * [ ] Neuroptics
 * [ ] Blueprint
