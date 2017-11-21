@@ -48,12 +48,6 @@ quest item
 * [x] Neuroptics
 * [ ] Blueprint
 
-### Loki
-
-* [ ] Systems (boos drop - Neptune/Psamathe, Hyena pack)
-* [x] Chassis
-* [ ] Neuroptics (boos drop - Neptune/Psamathe, Hyena pack)
-
 ### Nekros Prime
 
 * [x] Systems
@@ -121,6 +115,7 @@ Source: dojo research
 ### Excalibur
 ### Frost [reached rank 30 and deleted]
 ### Frost Prime
+### Loki
 ### Mag
 ### Nekros
 ### Nova
