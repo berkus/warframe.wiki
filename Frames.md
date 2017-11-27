@@ -20,6 +20,10 @@ Total slot capacity needed for frames: 37
 
 * [x] Night Systems (boss drop - Titania/Uranus, Tyl Regor)
 
+### Gara
+
+* [x] Blueprint (PoE drop)
+
 ### Harrow
 
 * [ ] Systems
