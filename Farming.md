@@ -2,7 +2,7 @@
 
 * Credits
   - Ceres/Seimeni (Defense, 5 waves ~= 25k cr) - Easy mode
-  - The Index (45k + 15 mins => 75k cr gain) - Not-too-easy mode
+  - The Index (Silver tier: 60k + 15 mins => 135k cr gain) - Good with fireteam
 
 * Salvage - Jupiter/Io (Defense, 5 waves ~= 3000 Salvage) - Easy mode
 
