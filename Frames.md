@@ -1,5 +1,5 @@
 Total slot capacity needed for frames: 37
-
+Slots currently available: 20
 
 ## In progress
 
@@ -49,14 +49,6 @@ Total slot capacity needed for frames: 37
 * [x] Chassis
 * [ ] Neuroptics
 * [ ] Blueprint
-
-### Nezha
-
-Bought blueprints from dojo, need resources to build
-
-* [ ] Systems
-* [ ] Chassis
-* [ ] Neuroptics
 
 ### Saryn Prime
 
@@ -114,6 +106,7 @@ Source: dojo research
 ### Loki
 ### Mag
 ### Nekros
+### Nezha
 ### Nova
 ### Nyx
 ### Oberon
