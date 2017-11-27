@@ -1,6 +1,6 @@
 ## Farming builds
 
-Soma Prime
+### Soma Prime
 
 * Rime Rounds (+60% Cold, +60% Status chance [max rank])
 * Heavy Caliber (+45% Damage, -15% Accuracy [rank 2])
