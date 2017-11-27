@@ -43,15 +43,6 @@ Total slot capacity needed for frames: 37
 * [ ] Neuroptics (7.52% drop from Uranus/Rosalind, Neptune/Laomedeia)
 * [ ] Blueprint (7.52% drop from Uranus/Rosalind, Neptune/Laomedeia)
 
-### Limbo
-
-quest item
-
-* [ ] Systems
-* [ ] Chassis
-* [x] Neuroptics
-* [ ] Blueprint
-
 ### Nekros Prime
 
 * [x] Systems
@@ -119,6 +110,7 @@ Source: dojo research
 ### Excalibur
 ### Frost [reached rank 30 and deleted]
 ### Frost Prime
+### Limbo
 ### Loki
 ### Mag
 ### Nekros
