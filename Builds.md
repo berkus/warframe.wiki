@@ -15,6 +15,14 @@
 
 ![](images/soma-prime-loadout1.jpg)
 
+* Serration (+135% Damage [rank 8])
+* Vital Sense (+120% Critical damage [max rank])
+* Point Strike (+150% Crit Chance [max rank])
+* Hammer Shot (+60% Crit Damage, +40% Status Chance [max rank])
+* Heavy Caliber (+% Damage, -% Accuracy [rank 3])
+* Stormbringer (+% Electricity [max rank])
+* Infected Clip (+% Toxin [max rank])
+
 ![](images/soma-prime-loadout2.jpg)
 
 ## Endgame builds
