@@ -1,4 +1,4 @@
-Total slot capacity needed for frames: 37
+Total slot capacity needed for frames: 37  
 Slots currently available: 20
 
 ## In progress
