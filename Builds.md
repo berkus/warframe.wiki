@@ -13,4 +13,8 @@
   * Swap for Wildfire (+20% Mag Capacity, +60% Heat [max rank]) for Blast damage
   * Swap for Infected Clip (+60% Toxin [rank 3]) for Viral damage
 
+![](images/soma-prime-loadout1.jpg)
+
+![](images/soma-prime-loadout2.jpg)
+
 ## Endgame builds
