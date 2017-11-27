@@ -10,7 +10,7 @@ Soma Prime
 * Serration (+135% Damage [rank 8])
 * Critical Delay (+32% Crit chance, -24% fire rate [rank 3])
 * Stormbringer (+60% Electricity [rank 3])
-  * Swap for Wildfire for Blast damage
-  * Swap for Infected Clip for Viral damage
+  * Swap for Wildfire (+20% Mag Capacity, +60% Heat [max rank]) for Blast damage
+  * Swap for Infected Clip (+60% Toxin [rank 3]) for Viral damage
 
 ## Endgame builds
