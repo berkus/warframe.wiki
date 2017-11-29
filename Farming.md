@@ -7,3 +7,5 @@
 * Salvage - Jupiter/Io (Defense, 5 waves ~= 3000 Salvage) - Easy mode
 
 * Argon Crystal - Teshub Exterminate mission in the Void, up to 8 crystals per run
+
+* Neurodes - [Playing](http://warframe.wikia.com/wiki/Eris) Eris nodes is an optimal method to obtain Neurodes.
