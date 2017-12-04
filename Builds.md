@@ -2,6 +2,8 @@
 
 ### Soma Prime
 
+#### Basic
+
 * Rime Rounds (+60% Cold, +60% Status chance [max rank])
 * Heavy Caliber (+45% Damage, -15% Accuracy [rank 2])
 * Vital Sense (+120% Critical damage [max rank])
@@ -13,6 +15,8 @@
   * Swap for Wildfire (+20% Mag Capacity, +60% Heat [max rank]) for Blast damage
   * Swap for Infected Clip (+60% Toxin [rank 3]) for Viral damage
 
+#### 5k DPS
+
 ![](images/soma-prime-loadout1.jpg)
 
 * Serration (+135% Damage [rank 8])
@@ -23,13 +27,15 @@
 * Stormbringer (+% Electricity [max rank])
 * Infected Clip (+% Toxin [max rank])
 
+#### ~8k DPS
+
 ![](images/soma-prime-loadout2.jpg)
 
 ## Endgame builds
 
 ### Soma Prime
 
-[20k DPS build](http://warframe-builder.com/Primary_Weapons/Builder/Soma_prime/t_30_22200033_132-1-5-133-7-5-134-2-5-137-0-10-140-4-5-141-6-5-159-5-5-626-3-5_137-7-132-8-134-6-626-9-140-9-159-9-141-6-133-6/en/2-0-65/148160/0)
+#### [20k DPS build](http://warframe-builder.com/Primary_Weapons/Builder/Soma_prime/t_30_22200033_132-1-5-133-7-5-134-2-5-137-0-10-140-4-5-141-6-5-159-5-5-626-3-5_137-7-132-8-134-6-626-9-140-9-159-9-141-6-133-6/en/2-0-65/148160/0)
 
 * Serration (+165% Damage [max rank])
 * Split Chamber (+90% Multishot [max rank])
