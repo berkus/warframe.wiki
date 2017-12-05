@@ -4,25 +4,35 @@
 
 ### Aura
 
+* Corrosive Projection (-5% Armor)
+* Dead Eye (+8,8% Sniper Rifle Dmg)
 * EMP Aura (-2,5% Corpus hit chance)
+* Energy Siphon (+0.6 Energy Rate [max rank])
 * Physique (+3% Health)
+* Rifle Amp (+4,5% Rifle Dmg)
+* Shotgun Amp (+3% Shotgun Dmg)
 * Speed Holster (+20% Holster Rate)
-* Shotgun Amp (+3% shotgun damage)
+* Toxin Resistance (+2,5% Toxin Resist)
 
 ### Primary
 
 * Rifle Riven Mod (find 12 Syndicate medallions)
 * [Primary] Sinister Reach (+3 Range)
+* [Flux Rifle] Status +25%..+41% 
 
 #### Rifle
 
-* [Rifle, x54] Ammo Drum (+5% Ammo Max)
+* [Rifle, x38] Ammo Drum (+5% Ammo Max)
 * [Rifle, x2] Bane of Corpus (+5% Dmg to Corpus)
+* [Rifle] Bane of Infested (+5% Dmg to Infested)
+* [Rifle] Continuous Misery (+25% Stat Duration)
 * [Rifle] Critical Delay (+8% Crit chance, -6% fire rate)
-* [Rifle, x5] Cryo Rounds (+15% Cold)
-* [Rifle, x3] Eagle Eye (+10% Zoom)
-* [Rifle, x13] Fast Hands (+6% Reload speed)
-* [Rifle, x2] Hush (-25% Hear Gunfire)
+* [Rifle, x10] Cryo Rounds (+15% Cold)
+* [Rifle, x4] Eagle Eye (+10% Zoom)
+* [Rifle, x24] Fast Hands (+6% Reload speed)
+* [Rifle, x2] Hammer Shot (+60% Crit Dmg, +40% Status Chance)
+* [Rifle] Heavy Caliber (+45% Damage, -15% Accuracy)
+* [Rifle, x4] Hush (-25% Hear Gunfire)
 * [Rifle, x3] Infected Clip (+15% Toxin)
 * [Rifle, x9] Magazine Warp (+5% Mag capacity)
 * [Rifle] Metal Auger (+0.4 Punch Through)
@@ -39,16 +49,20 @@
 
 #### Shotgun
 
-* [Shotgun, x35] Blunderbuss (+15% Crit Chance)
+* [Shotgun] Accelerated Blast (+15% Fire Rate, +15% Puncture)
+* [Shotgun] Ammo Stock (+5% Mag Cap)
+* [Shotgun, x2] Blaze (+15% Dmg, +15% Heat)
+* [Shotgun, x45] Blunderbuss (+15% Crit Chance)
 * [Shotgun] Charged Shell (+10% Electricity)
 * [Shotgun] Chilling Grasp (+15% Cold)
 * [Shotgun] Cleanse Corpus (+5% damage to Corpus)
-* [Shotgun, x7] Cleanse Infested (+5% damage to Infested)
+* [Shotgun, x8] Cleanse Infested (+5% damage to Infested)
+* [Shotgun, x2] Critical Deceleration (+8% Crit Chance, -5% Fire Rate)
 * [Shotgun, x8] Disruptor (+5% Impact)
 * [Shotgun] Fatal Acceleration (+10% Projectile speed)
-* [Shotgun, x13] Flechette (+5% Puncture)
+* [Shotgun, x18] Flechette (+5% Puncture)
 * [Shotgun] Hell's Chamber (+20% Multishot)
-* [Shotgun] Incendiary Coat (+15% Heat)
+* [Shotgun, x2] Incendiary Coat (+15% Heat)
 * [Shotgun, x13] Lingering Torment (+5% Status duration)
 * [Shotgun, x8] Point Blank (+15% Damage)
 * [Shotgun] Seeking Force (+0.4 Punch Through)
@@ -59,9 +73,14 @@
 * [Shotgun, x3] Tactical Pump (+3% Reload speed)
 * [Shotgun] Vicious Spread (+15% Damage, +10% Spread)
 
+#### Bow
+
+* Arrow Mutation (convert unused ammo into arrows)
+
 #### Sniper
 
-* [Sniper, x2] Charged Chamber (+10% Bonus Damage on first shot)
+* [Sniper, x2] Charged Chamber (+10% Bonus Dmg on first shot)
+* [Sniper] Depleted Reload (-10% Mag Cap, +8% Reload Speed)
 
 ### Secondary
 
