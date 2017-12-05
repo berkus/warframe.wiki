@@ -20,12 +20,12 @@ Slots currently available: 20
 (boss drop - Titania/Uranus, Tyl Regor)
 
 * [x] Night Aspect
-* [x] Night Chassis
+* [ ] Night Chassis
 * [x] Night Systems
 * [x] Night Neuroptics
 * [x] Day Aspect
-* [x] Day Chassis
-* [x] Day Systems
+* [ ] Day Chassis
+* [ ] Day Systems
 * [ ] Day Neuroptics
 
 ### Gara
