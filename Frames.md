@@ -21,6 +21,7 @@ Slots currently available: 20
 
 * [x] Night Aspect
 * [x] Night Systems
+* [x] Day Systems
 
 ### Gara
 
