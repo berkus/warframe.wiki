@@ -17,8 +17,10 @@ Slots currently available: 20
 * [x] Neuroptics (quest drop - Uranus junction)
 
 ### Equinox
+(boss drop - Titania/Uranus, Tyl Regor)
 
-* [x] Night Systems (boss drop - Titania/Uranus, Tyl Regor)
+* [x] Night Aspect
+* [x] Night Systems
 
 ### Gara
 
