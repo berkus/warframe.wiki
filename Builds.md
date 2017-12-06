@@ -33,7 +33,7 @@
 
 ### Astilla
 
-#### Basic (10k DPS)
+#### Basic ([10k DPS](https://goo.gl/xTGkDm))
 
 * Hell's Chamber (+120% Multishot [max rank])
 * Blaze (+60% Dmg, +60% Heat [max rank])
