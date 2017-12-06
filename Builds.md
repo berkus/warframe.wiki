@@ -31,6 +31,19 @@
 
 ![](images/soma-prime-loadout2.jpg)
 
+### Astilla
+
+#### Basic (10k DPS)
+
+* Hell's Chamber (+120% Multishot [max rank])
+* Blaze (+60% Dmg, +60% Heat [max rank])
+* Accelerated Blast (+60% Fire Rate, +60% Puncture [max rank])
+* Vicious Spread (+90% Dmg, +60% Spread [max rank])
+* Scattering Inferno (+15% Heat, +15% Status Chance [unranked])
+* Blunderbuss (+60% Crit Chance [rank 3])
+* Point Blank (+30% Dmg [rank 1])
+* Shotgun Ammo Mutation (+1/+3 shotgun ammo [unranked])
+
 ## Endgame builds
 
 ### Soma Prime
