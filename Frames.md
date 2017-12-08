@@ -51,6 +51,15 @@ Slots currently available: 20
 * [ ] Neuroptics (7.52% drop from Uranus/Rosalind, Neptune/Laomedeia)
 * [ ] Blueprint (7.52% drop from Uranus/Rosalind, Neptune/Laomedeia)
 
+### Mirage
+
+quest drop from Hidden Messages
+
+* [ ] Systems
+* [ ] Chassis
+* [x] Neuroptics
+* [ ] Blueprint
+
 ### Nekros Prime
 
 * [x] Systems
@@ -91,7 +100,6 @@ Slots currently available: 20
 ### Hydroid Prime
 ### Inaros
 ### Mesa
-### Mirage
 ### Nidus
 ### Octavia
 ### Saryn
