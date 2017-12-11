@@ -51,28 +51,19 @@ Slots currently available: 20
 * [ ] Neuroptics (7.52% drop from Uranus/Rosalind, Neptune/Laomedeia)
 * [ ] Blueprint (7.52% drop from Uranus/Rosalind, Neptune/Laomedeia)
 
-### Mirage
-
-quest drop from Hidden Messages
-
-* [ ] Systems
-* [ ] Chassis
-* [x] Neuroptics
-* [ ] Blueprint
-
 ### Nekros Prime
 
 * [x] Systems
 * [x] Chassis
 * [ ] Neuroptics
-* [ ] Blueprint
+* [x] Blueprint
 
 ### Saryn Prime
 
 * [x] Systems
 * [ ] Chassis
 * [ ] Neuroptics
-* [ ] Blueprint
+* [x] Blueprint
 
 ### Titania
 
@@ -94,6 +85,13 @@ quest drop from Hidden Messages
 * [ ] Neuroptics
 * [x] Blueprint
 
+### Wukong
+
+* [ ] Systems
+* [x] Chassis
+* [x] Neuroptics
+* [ ] Blueprint
+
 ## Not started
 
 ### Atlas
@@ -103,13 +101,6 @@ quest drop from Hidden Messages
 ### Nidus
 ### Octavia
 ### Saryn
-### Wukong
-
-Source: dojo research
-
-### Zephyr
-
-Source: dojo research
 
 ## Complete
 
@@ -121,6 +112,7 @@ Source: dojo research
 ### Limbo
 ### Loki
 ### Mag
+### Mirage
 ### Nekros
 ### Nezha
 ### Nova
@@ -130,4 +122,5 @@ Source: dojo research
 ### Trinity
 ### Vauban
 ### Volt
+### Zephyr
 
