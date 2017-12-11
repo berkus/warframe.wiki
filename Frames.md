@@ -19,11 +19,12 @@ Slots currently available: 20
 ### Equinox
 (boss drop - Titania/Uranus, Tyl Regor)
 
+* [x] Blueprint
 * [x] Night Aspect
 * [ ] Night Chassis
 * [x] Night Systems
-* [x] Night Neuroptics
-* [x] Day Aspect
+* [ ] Night Neuroptics
+* [ ] Day Aspect
 * [ ] Day Chassis
 * [ ] Day Systems
 * [ ] Day Neuroptics
