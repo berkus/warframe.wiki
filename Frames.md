@@ -4,12 +4,6 @@ Slots currently available: 20
 
 ## In progress
 
-### Ash
-
-* [x] Systems (quest drop - Natah)
-* [ ] Chassis
-* [ ] Neuroptics
-
 ### Chroma
 
 * [x] Blueprint
@@ -119,6 +113,7 @@ Slots currently available: 20
 
 ## Complete
 
+### Ash
 ### Banshee
 ### Ember
 ### Excalibur
