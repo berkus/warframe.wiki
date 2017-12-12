@@ -84,7 +84,7 @@ Slots currently available: 20
 
 * [ ] Systems
 * [ ] Chassis
-* [ ] Neuroptics
+* [x] Neuroptics
 * [x] Blueprint
 
 ### Wukong
