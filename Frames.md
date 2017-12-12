@@ -1,4 +1,4 @@
-Total frames including Primes: 51  
+Total frames including Primes: 52  
 Total slot capacity needed for frames: 34  
 Slots currently available: 20
 
@@ -105,6 +105,7 @@ Slots currently available: 20
 ### Loki Prime
 ### Mag Prime
 ### Mesa
+### Mirage Prime
 ### Nidus
 ### Nova Prime
 ### Nyx Prime
