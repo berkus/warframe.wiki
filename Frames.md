@@ -1,3 +1,4 @@
+Total frames including Primes: 51
 Total slot capacity needed for frames: 34  
 Slots currently available: 20
 
@@ -95,13 +96,25 @@ Slots currently available: 20
 
 ## Not started
 
+### Ash Prime
 ### Atlas
+### Banshee Prime
+### Ember Prime
 ### Hydroid Prime
 ### Inaros
+### Loki Prime
+### Mag Prime
 ### Mesa
 ### Nidus
+### Nova Prime
+### Nyx Prime
+### Oberon Prime
 ### Octavia
+### Rhino Prime
 ### Saryn
+### Trinity Prime
+### Vauban Prime
+### Volt Prime
 
 ## Complete
 
