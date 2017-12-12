@@ -24,10 +24,10 @@ Slots currently available: 20
 * [x] Night Aspect
 * [ ] Night Chassis
 * [x] Night Systems
-* [ ] Night Neuroptics
+* [+] Night Neuroptics
 * [ ] Day Aspect
 * [ ] Day Chassis
-* [ ] Day Systems
+* [+] Day Systems
 * [ ] Day Neuroptics
 
 ### Gara
@@ -90,8 +90,8 @@ Slots currently available: 20
 ### Wukong
 
 * [ ] Systems
-* [x] Chassis
-* [x] Neuroptics
+* [+] Chassis
+* [+] Neuroptics
 * [ ] Blueprint
 
 ## Not started
