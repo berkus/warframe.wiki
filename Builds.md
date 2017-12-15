@@ -44,9 +44,9 @@
 * Point Blank (+30% Dmg [rank 1])
 * Shotgun Ammo Mutation (+1/+3 shotgun ammo [unranked])
 
-#### Polarized
+#### Anti-Grineer (18,9k sus DPS)
 
-* 1 slot polarized Madurai, Orokin Catalyst installed
+(1 slot polarized Madurai, Orokin Catalyst installed)
 
 * Hell's Chamber (+120% Multishot [max rank])
 * Blaze (+60% Dmg, +60% Heat [max rank])
