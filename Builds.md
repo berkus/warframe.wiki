@@ -44,7 +44,7 @@
 * Point Blank (+30% Dmg [rank 1])
 * Shotgun Ammo Mutation (+1/+3 shotgun ammo [unranked])
 
-#### Basic2
+#### Polarized
 
 * 1 slot polarized Madurai, Orokin Catalyst installed
 
@@ -54,7 +54,7 @@
 * Point Blank (+90% Dmg [max rank])
 * Scattering Inferno (+60% Heat, +60% Status Chance [max rank])
 * Blunderbuss (+90% Crit Chance [max rank])
-* Shredder (+25% Slash [rank 4]) - NB: use Carrier for ammo instead of Shotgun Ammo Mutation
+* Charged Shell (+45% Electricity [rank 2])
 * Accelerated Blast (+60% Fire Rate, +60% Puncture [max rank])
 
 ## Endgame builds
