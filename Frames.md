@@ -11,13 +11,20 @@ Slots currently available: 20
 * [x] Chassis (quest drop)
 * [x] Neuroptics (quest drop - Uranus junction)
 
+### Ember Prime
+
+* [x] Systems
+* [ ] Chassis
+* [ ] Neuroptics
+* [ ] Blueprint
+
 ### Equinox
 (boss drop - Titania/Uranus, Tyl Regor)
 
 * [x] Blueprint
 * [x] Night Aspect
 * [ ] Night Chassis
-* [x] Night Systems
+* [+] Night Systems
 * [+] Night Neuroptics
 * [ ] Day Aspect
 * [ ] Day Chassis
@@ -40,6 +47,13 @@ Slots currently available: 20
 * [x] Chassis
 * [ ] Neuroptics
 
+### Hydroid Prime
+
+* [ ] Systems
+* [ ] Chassis
+* [x] Neuroptics
+* [ ] Blueprint
+
 ### Ivara
 
 * [x] Systems
@@ -51,6 +65,20 @@ Slots currently available: 20
 
 * [ ] Systems
 * [x] Chassis
+* [ ] Neuroptics
+* [ ] Blueprint
+
+### Oberon Prime
+
+* [x] Systems
+* [x] Chassis
+* [ ] Neuroptics
+* [ ] Blueprint
+
+### Octavia
+
+* [+] Systems
+* [ ] Chassis
 * [ ] Neuroptics
 * [ ] Blueprint
 
@@ -77,15 +105,15 @@ Slots currently available: 20
 ### Valkyr Prime
 
 * [ ] Systems
-* [ ] Chassis
+* [x] Chassis
 * [x] Neuroptics
 * [x] Blueprint
 
-### Wukong
+### Vauban Prime
 
 * [ ] Systems
-* [+] Chassis
-* [+] Neuroptics
+* [x] Chassis
+* [ ] Neuroptics
 * [ ] Blueprint
 
 ## Not started
@@ -93,8 +121,6 @@ Slots currently available: 20
 ### Ash Prime
 ### Atlas
 ### Banshee Prime
-### Ember Prime
-### Hydroid Prime
 ### Inaros
 ### Loki Prime
 ### Mag Prime
@@ -102,12 +128,9 @@ Slots currently available: 20
 ### Nidus
 ### Nova Prime
 ### Nyx Prime
-### Oberon Prime
-### Octavia
 ### Rhino Prime
 ### Saryn
 ### Trinity Prime
-### Vauban Prime
 ### Volt Prime
 
 ## Complete
@@ -132,5 +155,6 @@ Slots currently available: 20
 ### Trinity
 ### Vauban
 ### Volt
+### Wukong
 ### Zephyr
 
