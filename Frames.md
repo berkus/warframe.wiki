@@ -47,12 +47,12 @@ Slots currently available: 20
 * [ ] Neuroptics (7.52% drop from Uranus/Rosalind, Neptune/Laomedeia)
 * [ ] Blueprint (7.52% drop from Uranus/Rosalind, Neptune/Laomedeia)
 
-### Nekros Prime
+### Mesa
 
-* [x] Systems
+* [ ] Systems
 * [x] Chassis
 * [ ] Neuroptics
-* [x] Blueprint
+* [ ] Blueprint
 
 ### Saryn Prime
 
@@ -98,7 +98,6 @@ Slots currently available: 20
 ### Inaros
 ### Loki Prime
 ### Mag Prime
-### Mesa
 ### Mirage Prime
 ### Nidus
 ### Nova Prime
@@ -124,6 +123,7 @@ Slots currently available: 20
 ### Mag
 ### Mirage
 ### Nekros
+### Nekros Prime
 ### Nezha
 ### Nova
 ### Nyx
