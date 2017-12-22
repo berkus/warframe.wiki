@@ -63,6 +63,8 @@ Slots currently available: 20
 
 ### Mesa
 
+(boss drop - Mutalist Alad-V)
+
 * [ ] Systems
 * [x] Chassis
 * [ ] Neuroptics
