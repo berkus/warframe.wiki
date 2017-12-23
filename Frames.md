@@ -70,6 +70,13 @@ Slots currently available: 20
 * [ ] Neuroptics
 * [ ] Blueprint
 
+### Mirage Prime
+
+* [ ] Systems
+* [x] Chassis
+* [ ] Neuroptics
+* [ ] Blueprint
+
 ### Oberon Prime
 
 * [x] Systems
@@ -135,7 +142,6 @@ Slots currently available: 20
 ### Inaros
 ### Loki Prime
 ### Mag Prime
-### Mirage Prime
 ### Nidus
 ### Nova Prime
 ### Nyx Prime
