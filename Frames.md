@@ -84,6 +84,15 @@ Slots currently available: 20
 * [ ] Neuroptics
 * [ ] Blueprint
 
+### Saryn
+
+(boss drop - Kela De Thaym)
+
+* [ ] Systems
+* [x] Chassis
+* [ ] Neuroptics
+* [ ] Blueprint
+
 ### Saryn Prime
 
 * [x] Systems
@@ -131,7 +140,6 @@ Slots currently available: 20
 ### Nova Prime
 ### Nyx Prime
 ### Rhino Prime
-### Saryn
 ### Trinity Prime
 ### Volt Prime
 
