@@ -59,7 +59,7 @@ Slots currently available: 20
 * [x] Systems
 * [x] Chassis (5.64% drop from Ceres/Bode, Jupiter/Amalthea, 7.52% drop from Pavlov/Lua)
 * [ ] Neuroptics (7.52% drop from Uranus/Rosalind, Neptune/Laomedeia)
-* [ ] Blueprint (7.52% drop from Uranus/Rosalind, Neptune/Laomedeia)
+* [x] Blueprint (droped Pluto/Oceanum)
 
 ### Mesa
 
