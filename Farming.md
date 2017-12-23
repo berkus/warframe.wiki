@@ -9,3 +9,5 @@
 * Argon Crystal - Teshub Exterminate mission in the Void, up to 8 crystals per run
 
 * Neurodes - [Playing](http://warframe.wikia.com/wiki/Eris) Eris nodes is an optimal method to obtain Neurodes.
+
+* Oxium - Io, Jupiter can yield around 200 Oxium in 20 waves; Galatea, Neptune can yield around 500-700 Oxium in 20 minutes, and upwards of 1500 with a Nekros using Desecrate. 
