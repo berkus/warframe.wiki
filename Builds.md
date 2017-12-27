@@ -1,5 +1,14 @@
 ## Farming builds
 
+### Nekros Prime
+
+Energy Siphon
+Narrow Minded
+Redirection
+Vigor
+Intensify
+Flow
+
 ### Soma Prime
 
 #### Basic
