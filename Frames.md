@@ -161,7 +161,7 @@ Slots currently available: 20
 ### Loki
 ### Mag
 ### Mirage
-### Nekros
+### Nekros [reached rank 30 and deleted]
 ### Nekros Prime
 ### Nezha
 ### Nova
