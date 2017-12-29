@@ -50,16 +50,18 @@ Slots currently available: 20
 ### Hydroid Prime
 
 * [ ] Systems
-* [ ] Chassis
+* [x] Chassis
 * [x] Neuroptics
-* [ ] Blueprint
+* [x] Blueprint
 
-### Ivara
+### Inaros
 
-* [x] Systems
-* [x] Chassis (5.64% drop from Ceres/Bode, Jupiter/Amalthea, 7.52% drop from Pavlov/Lua)
-* [ ] Neuroptics (7.52% drop from Uranus/Rosalind, Neptune/Laomedeia)
-* [x] Blueprint (droped Pluto/Oceanum)
+(quest drop)
+
+* [ ] Systems
+* [ ] Chassis
+* [ ] Neuroptics
+* [x] Blueprint
 
 ### Mesa
 
@@ -104,7 +106,7 @@ Slots currently available: 20
 
 * [x] Systems
 * [ ] Chassis
-* [ ] Neuroptics
+* [x] Neuroptics
 * [x] Blueprint
 
 ### Titania
@@ -139,7 +141,6 @@ Slots currently available: 20
 ### Ash Prime
 ### Atlas
 ### Banshee Prime
-### Inaros
 ### Loki Prime
 ### Mag Prime
 ### Nidus
@@ -157,6 +158,7 @@ Slots currently available: 20
 ### Excalibur
 ### Frost [reached rank 30 and deleted]
 ### Frost Prime
+### Ivara
 ### Limbo
 ### Loki
 ### Mag
