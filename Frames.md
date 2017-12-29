@@ -47,6 +47,7 @@ Slots currently available: 20
 * [ ] Systems
 * [x] Chassis
 * [ ] Neuroptics
+* [ ] Blueprint
 
 ### Hydroid Prime
 
@@ -122,20 +123,14 @@ Slots currently available: 20
 * [x] Systems
 * [ ] Chassis
 * [ ] Neuroptics
+* [ ] Blueprint
 
 ### Valkyr Prime
 
 * [ ] Systems
-* [x] Chassis
-* [x] Neuroptics
-* [x] Blueprint
-
-### Vauban Prime
-
-* [ ] Systems
-* [x] Chassis
+* [ ] Chassis
 * [ ] Neuroptics
-* [ ] Blueprint
+* [x] Blueprint
 
 ## Not started
 
@@ -149,6 +144,7 @@ Slots currently available: 20
 ### Nyx Prime
 ### Rhino Prime
 ### Trinity Prime
+### Vauban Prime
 ### Volt Prime
 
 ## Complete
