@@ -121,7 +121,7 @@ Slots currently available: 20
 ### Saryn Prime
 
 * [x] Systems
-* [ ] Chassis
+* [x] Chassis
 * [x] Neuroptics
 * [x] Blueprint
 
