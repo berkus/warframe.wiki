@@ -90,10 +90,10 @@ Slots currently available: 20
 
 ### Mirage Prime
 
-* [ ] Systems
+* [x] Systems
 * [x] Chassis
 * [ ] Neuroptics
-* [x] Blueprint
+* [ ] Blueprint
 
 ### Oberon Prime
 
