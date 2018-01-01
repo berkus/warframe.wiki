@@ -118,13 +118,6 @@ Slots currently available: 20
 * [ ] Neuroptics
 * [ ] Blueprint
 
-### Saryn Prime
-
-* [x] Systems
-* [x] Chassis
-* [x] Neuroptics
-* [x] Blueprint
-
 ### Titania
 
 * [ ] Systems
@@ -179,6 +172,7 @@ Slots currently available: 20
 ### Nyx
 ### Oberon
 ### Rhino
+### Saryn Prime
 ### Trinity
 ### Vauban
 ### Volt
