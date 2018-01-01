@@ -4,6 +4,20 @@ Slots currently available: 20
 
 ## In progress
 
+### Ash Prime
+
+* [ ] Systems
+* [x] Chassis
+* [ ] Neuroptics
+* [ ] Blueprint
+
+### Banshee Prime
+
+* [ ] Systems
+* [ ] Chassis
+* [x] Neuroptics
+* [ ] Blueprint
+
 ### Chroma
 
 * [x] Blueprint
@@ -134,12 +148,10 @@ Slots currently available: 20
 
 ## Not started
 
-### Ash Prime
-### Atlas
-### Banshee Prime
+### Atlas [quest]
 ### Loki Prime
 ### Mag Prime
-### Nidus
+### Nidus [quest]
 ### Nova Prime
 ### Nyx Prime
 ### Rhino Prime
