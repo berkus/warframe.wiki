@@ -71,7 +71,7 @@ Slots currently available: 20
 
 * [ ] Systems
 * [x] Chassis
-* [ ] Neuroptics
+* [x] Neuroptics
 * [ ] Blueprint
 
 ### Mirage Prime
