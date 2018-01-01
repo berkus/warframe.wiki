@@ -93,7 +93,7 @@ Slots currently available: 20
 * [ ] Systems
 * [x] Chassis
 * [ ] Neuroptics
-* [ ] Blueprint
+* [x] Blueprint
 
 ### Oberon Prime
 
