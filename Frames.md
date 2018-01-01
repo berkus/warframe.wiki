@@ -16,7 +16,7 @@ Slots currently available: 20
 * [ ] Systems
 * [ ] Chassis
 * [x] Neuroptics
-* [ ] Blueprint
+* [x] Blueprint
 
 ### Chroma
 
