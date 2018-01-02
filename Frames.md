@@ -24,7 +24,7 @@ Slots currently available: 24
 
 * [x] Blueprint
 * [x] Systems
-    [ ] Saryn Systems (— boss drop,  Kela De Thaym on Merrow, Sedna) to build
+  - [ ] Saryn Systems (— boss drop,  Kela De Thaym on Merrow, Sedna) to build
 * [x] Chassis
 * [x] Neuroptics
 
