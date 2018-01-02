@@ -11,6 +11,8 @@ Slots currently available: 20
 * [ ] Neuroptics
 * [ ] Blueprint
 
+### Atlas [quest]
+
 ### Banshee Prime
 
 * [ ] Systems
@@ -79,6 +81,9 @@ Slots currently available: 20
 * [ ] Neuroptics
 * [x] Blueprint
 
+### Loki Prime
+### Mag Prime
+
 ### Mesa
 
 (boss drop - Mutalist Alad-V)
@@ -95,6 +100,10 @@ Slots currently available: 20
 * [x] Neuroptics
 * [ ] Blueprint
 
+### Nidus [quest]
+### Nova Prime
+### Nyx Prime
+
 ### Oberon Prime
 
 * [x] Systems
@@ -108,6 +117,8 @@ Slots currently available: 20
 * [ ] Chassis
 * [ ] Neuroptics
 * [ ] Blueprint
+
+### Rhino Prime
 
 ### Saryn
 
@@ -125,6 +136,8 @@ Slots currently available: 20
 * [ ] Neuroptics
 * [x] Blueprint
 
+### Trinity Prime
+
 ### Valkyr
 
 * [x] Systems
@@ -139,16 +152,6 @@ Slots currently available: 20
 * [ ] Neuroptics
 * [x] Blueprint
 
-## Not started
-
-### Atlas [quest]
-### Loki Prime
-### Mag Prime
-### Nidus [quest]
-### Nova Prime
-### Nyx Prime
-### Rhino Prime
-### Trinity Prime
 ### Vauban Prime
 ### Volt Prime
 
