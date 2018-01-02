@@ -1,6 +1,6 @@
 Total frames including Primes: 52  
 Total slot capacity needed for frames: 34  
-Slots currently available: 20
+Slots currently available: 24
 
 ## In progress
 
