@@ -23,9 +23,10 @@ Slots currently available: 24
 ### Chroma
 
 * [x] Blueprint
-* [x] Systems (quest drop) — need 1 Saryn Systems (— boss drop,  Kela De Thaym on Merrow, Sedna) to build (quest drop - Pluto junction)
-* [x] Chassis (quest drop)
-* [x] Neuroptics (quest drop - Uranus junction)
+* [x] Systems
+    [ ] Saryn Systems (— boss drop,  Kela De Thaym on Merrow, Sedna) to build
+* [x] Chassis
+* [x] Neuroptics
 
 ### Ember Prime
 
