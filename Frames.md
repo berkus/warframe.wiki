@@ -20,14 +20,6 @@ Slots currently available: 24
 * [x] Neuroptics
 * [x] Blueprint
 
-### Chroma
-
-* [x] Blueprint
-* [x] Systems
-  - [ ] Saryn Systems (— boss drop,  Kela De Thaym on Merrow, Sedna) to build
-* [x] Chassis
-* [x] Neuroptics
-
 ### Ember Prime
 
 * [x] Systems
@@ -85,15 +77,6 @@ Slots currently available: 24
 ### Loki Prime
 ### Mag Prime
 
-### Mesa
-
-(boss drop - Mutalist Alad-V)
-
-* [ ] Systems
-* [x] Chassis
-* [x] Neuroptics
-* [ ] Blueprint
-
 ### Mirage Prime
 
 * [x] Systems
@@ -127,7 +110,7 @@ Slots currently available: 24
 
 * [ ] Systems
 * [x] Chassis
-* [ ] Neuroptics
+* [x] Neuroptics
 * [ ] Blueprint
 
 ### Titania
@@ -160,6 +143,7 @@ Slots currently available: 24
 
 ### Ash
 ### Banshee
+### Chroma
 ### Ember
 ### Excalibur
 ### Frost [reached rank 30 and deleted]
@@ -168,6 +152,7 @@ Slots currently available: 24
 ### Limbo
 ### Loki
 ### Mag
+### Mesa
 ### Mirage
 ### Nekros [reached rank 30 and deleted]
 ### Nekros Prime
