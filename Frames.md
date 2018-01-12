@@ -133,7 +133,7 @@ Slots currently available: 24
 
 * [ ] Systems
 * [ ] Chassis
-* [ ] Neuroptics
+* [x] Neuroptics
 * [x] Blueprint
 
 ### Vauban Prime
