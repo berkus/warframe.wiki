@@ -1,5 +1,8 @@
 ## Farming locations
 
+* AXI relics
+  - Pluto/Hieracon (Excavation) - rng drop on every 400 cryotic
+
 * Credits
   - Ceres/Seimeni (Defense, 5 waves ~= 25k cr) - Easy mode
   - The Index (Silver tier: 60k + 15 mins => 135k cr gain) - Good with fireteam
