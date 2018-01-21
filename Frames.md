@@ -79,7 +79,7 @@ Slots currently available: 24
 
 ### Mirage Prime
 
-* [x] Systems
+* [x] Systems (need 2 argon to build)
 * [x] Chassis
 * [x] Neuroptics
 * [ ] Blueprint
