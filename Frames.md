@@ -11,7 +11,14 @@ Slots currently available: 24
 * [ ] Neuroptics
 * [ ] Blueprint
 
-### Atlas [quest]
+### Atlas
+
+(Jordas quest)
+
+* [ ] Systems
+* [ ] Chassis
+* [x] Neuroptics
+* [x] Blueprint
 
 ### Banshee Prime
 
