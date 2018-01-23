@@ -15,7 +15,7 @@ Slots currently available: 24
 
 (Jordas quest)
 
-* [ ] Systems
+* [x] Systems
 * [ ] Chassis
 * [x] Neuroptics
 * [x] Blueprint
