@@ -39,7 +39,7 @@ Slots currently available: 24
 
 * [x] Blueprint
 * [x] Night Aspect
-* [ ] Night Chassis
+* [x] Night Chassis
 * [x] Night Systems
 * [x] Night Neuroptics
 * [x] Day Aspect
