@@ -40,11 +40,11 @@ Slots currently available: 24
 * [x] Blueprint
 * [x] Night Aspect
 * [ ] Night Chassis
-* [+] Night Systems
-* [+] Night Neuroptics
+* [x] Night Systems
+* [x] Night Neuroptics
 * [x] Day Aspect
 * [ ] Day Chassis
-* [+] Day Systems
+* [x] Day Systems
 * [ ] Day Neuroptics
 
 ### Gara
