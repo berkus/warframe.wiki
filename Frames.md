@@ -77,7 +77,7 @@ Slots currently available: 24
 (quest drop)
 
 * [ ] Systems
-* [ ] Chassis
+* [x] Chassis
 * [x] Neuroptics
 * [x] Blueprint
 
