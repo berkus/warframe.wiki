@@ -72,15 +72,6 @@ Slots currently available: 24
 * [x] Neuroptics
 * [x] Blueprint
 
-### Inaros
-
-(quest drop)
-
-* [ ] Systems
-* [x] Chassis
-* [x] Neuroptics
-* [x] Blueprint
-
 ### Loki Prime
 ### Mag Prime
 
@@ -91,7 +82,10 @@ Slots currently available: 24
 * [x] Neuroptics
 * [ ] Blueprint
 
-### Nidus [quest]
+### Nidus
+
+(Glast Gambit quest)
+
 ### Nova Prime
 ### Nyx Prime
 
@@ -104,7 +98,9 @@ Slots currently available: 24
 
 ### Octavia
 
-* [+] Systems
+(Cephalon Suda quest)
+
+* [x] Systems
 * [ ] Chassis
 * [ ] Neuroptics
 * [ ] Blueprint
@@ -121,6 +117,8 @@ Slots currently available: 24
 * [ ] Blueprint
 
 ### Titania
+
+(New Loka quest)
 
 * [ ] Systems
 * [ ] Chassis
@@ -155,6 +153,7 @@ Slots currently available: 24
 ### Excalibur
 ### Frost [reached rank 30 and deleted]
 ### Frost Prime
+### Inaros
 ### Ivara
 ### Limbo
 ### Loki
